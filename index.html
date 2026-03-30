@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - С разработчик - МФТИ ФРКТ</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 40px 20px; background-color: #f4f4f9; }
+        .container { background: #fff; padding: 40px; box-shadow: 0 0 10px rgba(0,0,0,0.1); border-radius: 8px; }
+        header { border-bottom: 2px solid #00529b; padding-bottom: 20px; margin-bottom: 30px; }
+        h1 { margin: 0; color: #00529b; text-transform: uppercase; letter-spacing: 1px; }
+        .subtitle { font-size: 1.2em; color: #666; margin-top: 5px; }
+        .contact-info { margin-top: 15px; display: flex; flex-wrap: wrap; gap: 15px; font-size: 0.9em; }
+        .contact-info a { color: #00529b; text-decoration: none; }
+        section { margin-bottom: 25px; }
+        h2 { border-left: 4px solid #00529b; padding-left: 10px; font-size: 1.3em; color: #2c3e50; text-transform: uppercase; margin-bottom: 15px; }
+        .job-item { margin-bottom: 15px; }
+        .job-title { font-weight: bold; display: flex; justify-content: space-between; }
+        .job-date { color: #777; font-style: italic; }
+        .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        ul { padding-left: 20px; margin: 5px 0; }
+        li { margin-bottom: 5px; }
+        .badge { background: #eef2f7; border-radius: 4px; padding: 2px 8px; font-size: 0.85em; border: 1px solid #d1d9e0; }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { box-shadow: none; border: none; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Кузьминский Сергей</h1>
+        <div class="subtitle">C Developer </div>
+        <div class="contact-info">
+            <span>📍 Долгопрудный(Московская область)</span>
+            <span>📞 <a href="tel:+79297174195">+79297174195</a></span>
+            <span>📧 <a href="mailto:kuzminskii.siu@phystech.edu">kuzminskii.siu@phystech.edu</a></span>
+            <span>🔗 <a href="https://github.com/SergioFoma">GitHub</a></span>
+            <span>📱 <a href="https://t.me/IgusiI">Telegram</a></span>
+        </div>
+    </header>
+
+    <section>
+        <h2>О себе</h2>
+        <p>Студент 1-го курса ФРКТ МФТИ. Увлекаюсь низкоуровневым программированием. Обладаю базой в управлении памятью и архитектуре ЭВМ. Имею опыт работы в среде Linux.</p>
+    </section>
+
+    <section>
+        <h2>Образование</h2>
+        <div class="job-item">
+            <div class="job-title">
+                <span>МФТИ (Физтех)</span>
+                <span class="job-date">2025 — 2029</span>
+            </div>
+            <div>Физтех-школа радиотехники и компьютерных технологий (ФРКТ)</div>
+            <div class="badge">Бакалавриат: Прикладная математика и физика</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Технические навыки</h2>
+        <div class="skills-grid">
+            <div>
+                <strong>Языки и ОС:</strong>
+                <ul>
+                    <li>Уверенная работа на C </li>
+                    <li>Linux</li>
+                    <li>Assembler x86 (базовое чтение и написание кода)</li>
+                </ul>
+            </div>
+            <div>
+                <strong>Инструментарий:</strong>
+                <ul>
+                    <li>Git, GitHub</li>
+                    <li>Make</li>
+                    <li>GCC</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+
+    <h2>Проекты</h2>
+        <div class="job-item">
+            <div class="job-title">Все проекты находятся в Pinned GitHub</div>
+        </div>
+        <div class="job-item">
+            <div class="job-title">Собственный язык программирования и компилятор (C/C++)</div>
+            <ul>
+                <li>Спроектировал и реализовал полный цикл компиляции собственного языка программирования в исполняемый машинный код .</li>
+            </ul>
+        </div>
+        <div class="job-item">
+            <div class="job-title">Эмулятор процессора и ассемблер (C/C++)</div>
+            <ul>
+                <li>Разработал программную модель процессора со своей системой команд, ассемблером и виртуальной машиной для исполнения байт-кода.</li>
+            </ul>
+        </div>
+        <div class="job-item">
+            <div class="job-title">Дифференциатор (C/C++)</div>
+            <ul>
+                <li>Реализовал систему автоматического дифференцирования математических выражений с выводом подробного отчета.</li>
+            </ul>
+        </div>
+        <div class="job-item">
+            <div class="job-title">Асинхронный сетевой клиент и серевер на базе Libuv (C, проект находится еще в разработке ) </div>
+            <ul>
+                <li>Разработал клиентское приложение для двустороннего обмена данными с сервером, использующее асинхронную модель ввода-вывода.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Дополнительные курсы</h2>
+        <ul>
+            <li>Закончил дополнительный крус первого семестра ФРКТ Дединского Ильи Рудольфовича по язку C.</li>
+        </ul>
+    </section>
+</div>
+
+</body>
+</html>
